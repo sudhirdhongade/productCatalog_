@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tejas\\source\\repos\\ProductCatalog\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A788958D-287D-4CDA-98C2-44607A731E99}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\tejas\\source\\repos\\productcatalog\\productcatalog\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A788958D-287D-4CDA-98C2-44607A731E99}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A788958D-287D-4CDA-98C2-44607A731E99}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\tejas\\source\\repos\\productcatalog\\productcatalog\\productcatalog.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A788958D-287D-4CDA-98C2-44607A731E99}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\productcatalog.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A788958D-287D-4CDA-98C2-44607A731E99}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\tejas\\source\\repos\\productcatalog\\productcatalog\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A788958D-287D-4CDA-98C2-44607A731E99}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A788958D-287D-4CDA-98C2-44607A731E99}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\tejas\\source\\repos\\productcatalog\\productcatalog\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A788958D-287D-4CDA-98C2-44607A731E99}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A788958D-287D-4CDA-98C2-44607A731E99}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\tejas\\source\\repos\\productcatalog\\productcatalog\\migrations\\20251221095359_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A788958D-287D-4CDA-98C2-44607A731E99}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\migrations\\20251221095359_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A788958D-287D-4CDA-98C2-44607A731E99}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\tejas\\source\\repos\\productcatalog\\productcatalog\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A788958D-287D-4CDA-98C2-44607A731E99}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A788958D-287D-4CDA-98C2-44607A731E99}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\tejas\\source\\repos\\productcatalog\\productcatalog\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A788958D-287D-4CDA-98C2-44607A731E99}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A788958D-287D-4CDA-98C2-44607A731E99}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\tejas\\source\\repos\\productcatalog\\productcatalog\\repositores\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A788958D-287D-4CDA-98C2-44607A731E99}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\repositores\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A788958D-287D-4CDA-98C2-44607A731E99}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\tejas\\source\\repos\\productcatalog\\productcatalog\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A788958D-287D-4CDA-98C2-44607A731E99}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A788958D-287D-4CDA-98C2-44607A731E99}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\tejas\\source\\repos\\productcatalog\\productcatalog\\repositores\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A788958D-287D-4CDA-98C2-44607A731E99}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\repositores\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A788958D-287D-4CDA-98C2-44607A731E99}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\tejas\\source\\repos\\productcatalog\\productcatalog\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A788958D-287D-4CDA-98C2-44607A731E99}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A788958D-287D-4CDA-98C2-44607A731E99}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\tejas\\source\\repos\\productcatalog\\productcatalog\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A788958D-287D-4CDA-98C2-44607A731E99}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductCatalog",
+              "DocumentMoniker": "C:\\Users\\tejas\\source\\repos\\ProductCatalog\\ProductCatalog\\ProductCatalog.csproj",
+              "RelativeDocumentMoniker": "ProductCatalog\\ProductCatalog.csproj",
+              "ToolTip": "C:\\Users\\tejas\\source\\repos\\ProductCatalog\\ProductCatalog\\ProductCatalog.csproj",
+              "RelativeToolTip": "ProductCatalog\\ProductCatalog.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-21T14:26:38.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\tejas\\source\\repos\\ProductCatalog\\ProductCatalog\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ProductCatalog\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\tejas\\source\\repos\\ProductCatalog\\ProductCatalog\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ProductCatalog\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T14:09:35.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\tejas\\source\\repos\\ProductCatalog\\ProductCatalog\\Services\\IProductService.cs",
+              "RelativeDocumentMoniker": "ProductCatalog\\Services\\IProductService.cs",
+              "ToolTip": "C:\\Users\\tejas\\source\\repos\\ProductCatalog\\ProductCatalog\\Services\\IProductService.cs",
+              "RelativeToolTip": "ProductCatalog\\Services\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T13:36:57.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\tejas\\source\\repos\\ProductCatalog\\ProductCatalog\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "ProductCatalog\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\tejas\\source\\repos\\ProductCatalog\\ProductCatalog\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "ProductCatalog\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T11:19:22.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\tejas\\source\\repos\\ProductCatalog\\ProductCatalog\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ProductCatalog\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\tejas\\source\\repos\\ProductCatalog\\ProductCatalog\\Models\\Product.cs",
+              "RelativeToolTip": "ProductCatalog\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T11:09:48.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\tejas\\source\\repos\\ProductCatalog\\ProductCatalog\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "ProductCatalog\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\tejas\\source\\repos\\ProductCatalog\\ProductCatalog\\Services\\ProductService.cs",
+              "RelativeToolTip": "ProductCatalog\\Services\\ProductService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowCEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T10:59:12.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\tejas\\source\\repos\\ProductCatalog\\ProductCatalog\\Repositores\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "ProductCatalog\\Repositores\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\tejas\\source\\repos\\ProductCatalog\\ProductCatalog\\Repositores\\ProductRepository.cs",
+              "RelativeToolTip": "ProductCatalog\\Repositores\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T10:35:19.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IproductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\tejas\\source\\repos\\ProductCatalog\\ProductCatalog\\Repositores\\IproductRepository.cs",
+              "RelativeDocumentMoniker": "ProductCatalog\\Repositores\\IproductRepository.cs",
+              "ToolTip": "C:\\Users\\tejas\\source\\repos\\ProductCatalog\\ProductCatalog\\Repositores\\IproductRepository.cs",
+              "RelativeToolTip": "ProductCatalog\\Repositores\\IproductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T10:31:15.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20251221095359_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\tejas\\source\\repos\\ProductCatalog\\ProductCatalog\\Migrations\\20251221095359_InitialCreate.cs",
+              "RelativeDocumentMoniker": "ProductCatalog\\Migrations\\20251221095359_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\tejas\\source\\repos\\ProductCatalog\\ProductCatalog\\Migrations\\20251221095359_InitialCreate.cs",
+              "RelativeToolTip": "ProductCatalog\\Migrations\\20251221095359_InitialCreate.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T09:54:00.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tejas\\source\\repos\\ProductCatalog\\ProductCatalog\\Program.cs",
+              "RelativeDocumentMoniker": "ProductCatalog\\Program.cs",
+              "ToolTip": "C:\\Users\\tejas\\source\\repos\\ProductCatalog\\ProductCatalog\\Program.cs",
+              "RelativeToolTip": "ProductCatalog\\Program.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAowDIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T09:15:42.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\tejas\\source\\repos\\ProductCatalog\\ProductCatalog\\appsettings.json",
+              "RelativeDocumentMoniker": "ProductCatalog\\appsettings.json",
+              "ToolTip": "C:\\Users\\tejas\\source\\repos\\ProductCatalog\\ProductCatalog\\appsettings.json",
+              "RelativeToolTip": "ProductCatalog\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-21T09:13:46.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\tejas\\source\\repos\\ProductCatalog\\ProductCatalog\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ProductCatalog\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\tejas\\source\\repos\\ProductCatalog\\ProductCatalog\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ProductCatalog\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T09:10:48.622Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
